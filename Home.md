@@ -1,4 +1,4 @@
-Welcome to the Cloaked-Hipster wiki!
+Welcome to the Todd Warren wiki!
 ====================================
 This is the repository of information about the Cloaked-Hipster Project.  Specifically about using and contributing to it.   What follows is a discussion of the major sections.
 
@@ -13,5 +13,5 @@ The Architecture Section of the wiki provides and overview of the construction o
 [Filing Issues](Filing Issues)
 -------------
 This section describes how github issues are used in this project, and procedures for filing issues:  Requests for new stories, enhancements or to report bugs in the system.   It also describes the workflow the team uses to handle new requests.
-=======
+
 Welcome to the new-toddwinc wiki!
